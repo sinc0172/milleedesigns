@@ -30,6 +30,9 @@ ABOUT:
     Featured on the 'About' page instead of the footer.
 
 PROJECTS:
+    DIV ELEMENT:
+    I used div instead of an article or section for the project cards, project images, and project links, as these items did not require a heading element. I need to be able to target these sections to properly format them using CSS. The cards are their own feature that is formatted without a heading, so the same logic applies here.
+
     IFRAME:
     Featured on 'project-3', as the relevant project was uploaded to YouTube. I had to use the specific embed code provided from YouTube to get the iframe to properly work.
 
