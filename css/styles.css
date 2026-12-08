@@ -1,0 +1,722 @@
+* {
+    box-sizing: border-box;
+}
+
+/* colour palette */
+:root {
+    --primary-color: #C24325;
+    --secondary-color: #caf2e1;
+    --text: #3E2B23;
+    --page-background: #f5f2ef;
+
+    /* colour palette with oklch colour values */
+    --dark: oklch(0.3 0.1 50);
+    --button-color: oklch(0.7 0.1 50);
+    --hover: oklch(0.8 0.05 70);
+
+    /* typography properties */
+    font-family: 'Inter', Helvetica, Arial, system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    background-color: var(--page-background);
+    color: var(--text);
+
+    /* added spacing properities */
+    --border-radius: 10px;
+    --full-space: 1rem;
+    --half-space: 0.5rem;
+    --double-space: 2rem;
+    --button: 0.5rem 1rem;
+    --header: 0.5rem 2rem;
+    --footer: 3rem 1rem 3rem 1.5rem;
+}
+
+/* image styling */
+* img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2 {
+    font-family: 'Momo Signature', cursive;
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+    text-wrap: balance;
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 0.4rem;
+}
+
+h3 {
+    font-family: 'Inter', Helvetica, Arial, system-ui, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-wrap: balance;
+    text-transform: uppercase;
+    color: var(--dark);
+}
+
+h4 {
+    font-family: 'Inter', Helvetica, Arial, system-ui, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--dark);
+}
+
+h5 {
+    font-family: 'Inter', Helvetica, Arial, system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--dark);
+}
+
+/* site header styling */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--header);
+    background-color: var(--primary-color);
+}
+
+.site-title a {
+    color: #f5f2ef;
+    text-decoration: none;
+}
+
+.site-title a:focus-visible {
+    outline: 0.2rem solid var(--page-background);
+    outline-offset: 0.4rem;
+}
+
+.main-nav {
+    display: flex;
+    gap: 3rem;
+    color: #f5f2ef;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #f5f2ef;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover, a:focus {
+    color: var(--secondary-color);
+    text-decoration: wavy underline;
+    text-decoration-color: var(--secondary-color);
+}
+
+.main-nav a:focus-visible {
+    outline: 0.2rem solid var(--page-background);
+    outline-offset: 0.4rem;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40rem;
+    left: 0;
+    background-color: var(--primary-color);
+    color: var(--page-background);
+    padding: 1rem 2rem;
+    z-index: 100;
+    transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+/* card display */
+#projects-carousel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: var(--full-space);
+}
+
+.card {
+    flex: 1;
+    flex-basis: 300px;
+    border: 2px solid var(--dark);
+    border-radius: var(--border-radius);
+    text-align: center;
+    background-color: #f5f2ef;
+    color: #3e3b23;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px 10px 0 0;
+}
+
+.card h3 {
+    margin: 10px;
+}
+
+.card p {
+    margin: 10px;
+    text-align: justify;
+}
+
+.card a {
+    display: inline-block;
+    margin: 10px;
+    padding: var(--button);
+    background-color: var(--primary-color);
+    color: var(--page-background);
+    text-decoration: none;
+    border-radius: var(--border-radius);
+}
+
+.card a:hover, .card a:focus {
+    background-color: var(--hover);
+    color: var(--text);
+    text-decoration: wavy underline;
+    text-decoration-color: var(--text);
+    border: 1px solid var(--text);
+}
+
+.card a:focus-visible {
+    outline: 0.2rem solid var(--primary-color);
+    outline-offset: 0.4rem;
+}
+
+/* skill list banner */
+
+#skills-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 75px;
+    list-style: none;
+    height: 100px;
+    background-color: var(--text);
+    color: var(--page-background)
+}
+
+#skills-list li {
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+/* styling the about section */
+#about {
+    display: grid;
+    grid-template-columns: 500px 1fr;
+    grid-template-areas: 
+        "image title"
+        "image description"
+        "image link"
+        "image .";
+    gap: 20px;
+}
+
+#about h2 {
+    grid-area: title;
+}
+
+#about p {
+    grid-area: description;
+}
+
+#about a {
+    grid-area: link;
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--text);
+}
+
+#about a:hover, #about a:focus {
+    grid-area: link;
+    text-decoration: wavy underline;
+    color: var(--primary-color);
+}
+
+#about a:focus-visible {
+    outline: 0.2rem solid var(--primary-color);
+    outline-offset: 0.4rem;
+}
+
+#about img {
+    grid-area: image;
+}
+
+/* styling the ramblings section */
+#ramblings {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "title link"
+        "first second";
+    gap: 40px;
+
+    background-color: var(--text);
+    padding: 0.5rem 0.75rem 1rem 0.75rem;
+}
+
+#ramblings h2 {
+    grid-area: title;
+    color: var(--secondary-color);
+}
+
+#ramblings a {
+    grid-area: link;
+    padding: 3rem 0 0 0;
+    color: var(--page-background);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+#ramblings a:hover, #ramblings a:focus {
+    text-decoration: wavy underline;
+    color: var(--secondary-color);
+    font-weight: 500;
+}
+
+#ramblings a:focus-visible {
+    outline: 0.2rem solid var(--primary-color);
+    outline-offset: 0.4rem;
+}
+
+#ramblings article {
+    background-color: var(--page-background);
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+}
+
+#nov-5 {
+    grid-area: first;
+    --page-background: #caf2e1;
+}
+
+#nov-3 {
+    grid-area: second;
+}
+
+/* projects list & let's connect form */
+#bottom-section {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-areas:
+        "projects connect";
+}
+
+#projects-list {
+    grid-area: projects;
+    padding: 0 0 0 0.75rem;
+    border-right-style: solid;
+    border-right-color: var(--text);
+}
+
+#projects-list li a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+#projects-list li a:hover, #projects-list li a:focus {
+    text-decoration: wavy underline;
+}
+
+#projects-list li a:focus-visible {
+    outline: 0.2rem solid var(--primary-color);
+    outline-offset: 0.4rem;
+}
+
+#button-view-projects {
+    display: inline-block;
+    margin: 10px;
+    padding: var(--button);
+    background-color: var(--primary-color);
+    color: var(--page-background);
+    text-decoration: none;
+    border-radius: var(--border-radius);
+}
+
+#button-view-projects:hover, #button-view-projects:focus {
+    background-color: var(--hover);
+    color: var(--text);
+    text-decoration: wavy underline;
+    text-decoration-color: var(--text);
+    border: 1px solid var(--text);
+}
+
+#contact {
+    grid-area: connect;
+    padding: 0 0.5rem 4rem 1rem;
+}
+
+#contact input[type=text], #contact input[type=email] {
+    width: 100%;
+    padding: var(--half-space);
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+#contact select {
+    width: 100%;
+    padding: var(--half-space);
+    margin: 10px 0;
+    border: 1px solid #b4b2b1;
+    background-color: #fefefe;
+}
+
+#contact textarea {
+    width: 100%;
+    padding: var(--half-space);
+}
+
+#contact button {
+    width: 100%;
+    border: none;
+    color: var(--page-background);
+    background-color: var(--primary-color);
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    padding: var(--full-space);
+    font-weight: 500;
+}
+
+#contact button:hover, #contact button:focus {
+    width: 100%;
+    border: 1px solid var(--text);
+    color: var(--text);
+    background-color: var(--hover);
+    text-decoration: wavy underline;
+    text-decoration-color: var(--text);
+    font-weight: 500;
+    padding: var(--full-space);
+}
+
+#contact button:focus-visible {
+    outline: 0.2rem solid var(--primary-color);
+    outline-offset: 0.4rem;
+}
+
+/* styling the footer */
+footer {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+        "copyright socials";
+    gap: 40px;
+
+    background-color: var(--primary-color);
+    color: #f5f2ef;
+    padding: var(--footer);
+}
+
+footer p {
+    grid-area: copyright;
+}
+
+footer table {
+    width: 100%;
+}
+footer table caption {
+    font-family: 'Momo Signature', cursive;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    text-align: left;
+    text-transform: lowercase;
+}
+
+footer table th {
+    position: absolute;
+    bottom: -100px;
+    left: -100px;
+}
+
+footer table td a {
+    color: var(--secondary-color);
+}
+
+footer table td a:focus-visible {
+    outline: 0.2rem solid var(--page-background);
+    outline-offset: 0.4rem;
+}
+
+
+
+/* STYLING THE ABOUT PAGE */
+#about-content {
+    display: grid;
+    grid-template-columns: 500px 2fr;
+    grid-template-areas: 
+        "image title"
+        "image intro"
+        "image outside"
+        "image p"
+        "image fav"
+        "image list"
+        "image link";
+    gap: 5px;
+    padding: 1rem 1rem 2rem 1rem;
+}
+
+#about-content img {
+    grid-area: image;
+}
+
+#about-content h2 {
+    grid-area: title;
+    margin: 20px;
+}
+
+#about-content #intro {
+    grid-area: intro;
+    margin: 20px;
+}
+
+#outside-design {
+    grid-area: outside;
+    margin: 20px;
+}
+
+#about-content p {
+    grid-area: p;
+    margin: 20px;
+}
+
+#about-fav {
+    grid-area: fav;
+    margin: 20px;
+} 
+
+#about-content dl {
+    grid-area: list;
+    margin: 20px;
+}
+
+#about-content dt {
+    font-weight: 500;
+    color: var(--dark);
+    padding: 0 0.1rem 0 0;
+}
+
+#about-content #projects-link {
+    grid-area: link;
+    margin: 20px;
+}
+
+#about-content a {
+    color: var(--primary-color);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+#about-content a:hover, #about-content a:focus {
+    text-decoration: wavy underline;
+}
+
+#about-content a:focus-visible {
+    outline: 0.2rem solid var(--primary-color);
+    outline-offset: 0.4rem;
+}
+
+/* STYLING INDIVIDUAL PROJECT PAGES */
+#project-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: var(--full-space);
+    text-align: center;
+}
+
+#project-links a {
+    color: var(--primary-color);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+#project-links a:hover, #project-links a:focus {
+    text-decoration: wavy underline;
+}
+
+#projects-links a:focus-visible {
+    outline: 0.2rem solid var(--primary-color);
+    outline-offset: 0.4rem;
+}
+
+#dirtypig, #mountadanac, #letstalk, #purefreshness {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas: 
+        "title first"
+        "list second";
+    gap: 5px;
+    padding: var(--full-space);
+}
+
+#dirtypig h2, #mountadanac h2, #letstalk h2, #purefreshness h2 {
+    grid-area: title;
+    margin: 10px 0 0 40px;
+}
+
+.first {
+    grid-area: first;
+}
+
+.second {
+    grid-area: second;
+
+}
+
+.project-design {
+    grid-area: list;
+    margin: 20px;
+
+    list-style-type: none;
+    list-style-position: outside;
+    font-weight: 500;
+}
+
+#dirtypig-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#mountadanac-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#project-3 video {
+    width: 100%;
+}
+
+#letstalk-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#purefreshness-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* STYLING RAMBLINGS PAGE */
+#ramblings-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+        "title title title ."
+        "archives content content content";
+    gap: 20px;
+    padding: 0 0 1rem 0;
+}
+
+#ramblings-title {
+    grid-area: title;
+    margin: 0 0 0 40px;
+    border-bottom-style: solid;
+    border-color: var(--dark);
+}
+
+#ramblings-title em {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+#archives {
+    grid-area: archives;
+    margin: 0 0 0 40px;
+    padding: var(--full-space);
+
+    background-color: var(--secondary-color);
+}
+
+#archives h3 {
+    margin: 0 0 0 10px;
+}
+
+#november {
+    grid-area: content;
+    display: grid;
+    gap: 10px;
+    padding: 0 0.5rem 0 0;
+    margin: 0 0 0 20px;
+}
+
+#november article {
+    padding: 1.5rem;
+    border-style: solid;
+    border-color: var(--dark);
+    border-radius: var(--border-radius);
+}
+
+#november article em {
+    background-color: var(--primary-color);
+    border-radius: var(--border-radius);
+    padding: 0.75rem;
+    color: var(--page-background);
+}
+
+/* STYLING MAIN CONTACT PAGE */
+#main-contact {
+    background-color: var(--page-background);
+}
+
+/* PREFERS REDUCED MOTION GUARD BLOCK */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* PREFERS DARK MODE */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary-color: #C24325;
+        --secondary-color: #caf2e1;
+        --text: #f5f2ef;
+        --page-background: #000;
+    }
+
+    #about-content h3 {
+        color: var(--button-color);
+    }
+
+    #about-content dt {
+        color: var(--button-color);
+    }
+
+    #ramblings {
+        background-color: var(--dark);
+    }
+
+    #ramblings a {
+        color: var(--text);
+    }
+
+    h4 {
+        color: var(--primary-color);
+    }
+
+    #nov-5 {
+        --page-background: var(--text);
+        color: #000
+    }
+
+    #november h3 {
+        color: var(--button-color);
+    }
+
+    #archives {
+        color: var(--page-background);
+    }
+}
