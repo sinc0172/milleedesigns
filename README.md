@@ -7,7 +7,7 @@ Only featuring 4 projects rather than 5. This is due to the limited available co
 The 'Ramblings' page has been changed to 'Blog'. This is a more recognizable navigation item and is a common word for what the page is meant to feature. 
 
 IFRAME:
-Featured on 'project-3', as the relevant project was uploaded to YouTube.
+Featured on 'project-3', as the relevant project was uploaded to YouTube. I had to use the specific embed code provided from YouTube to get the iframe to properly work.
 
 CONTACT FORM: 
 The method selected for the contact form is POST, as the data collected from the form is not intended to be visible in the URL and may contain sensitive information. It will be sent to the server to be processed.
