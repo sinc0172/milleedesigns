@@ -32,9 +32,44 @@
 
     <!-- main content of the homepage -->
     <main id="main">
-        <!-- projects carousel at top of page -->
-        <section id="projects-carousel">
-            <h2>Projects</h2>
+        <!-- hero video: demo reel -->
+        <video controls
+                width="800" height="450"
+                poster="images/homepage-images/blog-cover.png"
+                preload="metadata">
+            <source src="videos/demo-reel.mp4" type="video/mp4">
+            Your browser does not support embedded video.
+            <a href="videos/demo-reel.mp4">Download the video</a> instead.
+        </video>
+
+        <!-- list of design skills -->
+        <article>
+            <h2 id="skills-title">Design Skills</h2>
+            <ul id="skills-list">
+                <li>Web Design & Development</li>
+                <li>Motion Graphics</li>
+                <li>Portrait Photography</li>
+                <li>Brand Development</li>
+            </ul>
+        </article>
+
+        <!-- about the designer -->
+        <section id="about">
+            <article id="combo-title">
+                <h2 id="first-title">Hi I'm</h2>
+                <h2 id="second-title">Millee!</h2>
+            </article>
+            <p>I'm a passionate designer with a love for creating engaging user experiences and compelling visual content. A graduate of the Graphic Design program at Cambrian College, I dedicate my time to creating meaningful designs that resonate with users. I'm currently attending the Interactive Media Management program at Algonquin College, with the goal of improving my skills in video production and front-end development.</p>
+            <img src="images/millie-portrait.jpg" alt="Portrait of the designer, Emily Sinclair. She has shoulder-length dark brown hair with pink bangs. She is wearing a striped collared shirt with a black tie and a silver choker." width="500" height="624">
+            <a href="about.html">Learn more about me</a>
+        </section>
+
+        <!-- project cards -->
+        <section id="projects">
+            <article id="combo-title">
+                <h2 id="first-title">From the Archives</h2>
+                <h2 id="second-title">Previous Projects</h2>
+            </article>
                 <article class="card">
                     <img src="images/homepage-images/project-1.jpg" alt="Project 1: Displays an image of an iPhone that has pixel art icons of pigs that represent chores." width="300" height="240">
                     <h3>DirtyPig</h3>
@@ -61,45 +96,86 @@
                 </article>
             </section>
 
-        <!-- list of design skills -->
-         <!-- shows error on W3C checker - intentional lack of title as this is meant to be a design element, not a content section  -->
-        <article>
-            <ul id="skills-list">
-                <li>UI Design</li>
-                <li>Motion Graphics</li>
-                <li>Brand Development</li>
-                <li>Video Editing</li>
-                <li>Photography</li>
-                <li>HTML & CSS</li>
-            </ul>
-        </article>
-
-        <!-- about the designer -->
-        <section id="about">
-            <h2>Hi I'm Millie!</h2>
-            <p>I'm a passionate designer with a love for creating engaging user experiences and compelling visual content. A graduate of the Graphic Design program at Cambrian College, I dedicate my time to creating meaningful designs that resonate with users. I'm currently attending the Interactive Media Management program at Algonquin College, with the goal of improving my skills in video production and front-end development.</p>
-            <img src="images/millie-portrait.jpg" alt="Portrait of the designer, Emily Sinclair. She has shoulder-length dark brown hair with pink bangs. She is wearing a striped collared shirt with a black tie and a silver choker." width="500" height="624">
-            <a href="about.html">Click to learn more about me!</a>
+        <!-- new content section; link to blog page AND YouTube -->
+        <section id="blog">
+            <article id="combo-title">
+                <h2 id="first-title">What's</h2>
+                <h2 id="second-title">New?</h2>
+            </article>
+            <p>Looking for my most recent content? Look no furthur! Get up to date with my designing through my latest blog post, long-form video, or social media!</p>
+            <article id="social-links">
+                <a href="https://www.instagram.com/milleedesigns" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.youtube.com/@milleedesigns" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://pin.it/3mG8DVLyl" target="_blank" rel="noopener noreferrer">Pinterest</a>
+            </article>
+            <section id="recent-posts">
+                <h3>Latest Blog</h3>
+                <article id="recent-blog">
+                    <img src="images/homepage-images/blog-cover.png" alt="A screencap of the most recent blog post. The image features the decorative 'm' of the Millee Designs logo." width="126" height="104">
+                    <h4>Brand Launch</h4>
+                    <p>29/12/2026</p>
+                    <a href="blog.html" target="_blank" rel="noopener noreferrer">View Post</a>
+                </article>
+                <article id="recent-video">
+                    <a href="https://www.youtube.com/@milleedesigns" target="_blank" rel="noopener noreferrer">
+                        <img src="images/homepage-images/thumbnail.png" alt="A thumbnail of the most recent YouTube video. The image features a portrait of Millee, sporting a striped collar shirt with a black tie. They have short brown hair with pink straight bangs." width="464" height="262">
+                        <h4>Intro Video</h4>
+                        <p>Posted: 29/12/2026</p>
+                    </a>
+                </article>
+            </section>
         </section>
 
-        <!-- blog content section -->
-        <section id="blog">
-            <h2>Blog Posts</h2>
-            <article id="nov-5">
-                <h3>Title: November 5, 2026</h3>
-                <p>Deschooling feeld vagus nerve moka pot claire saffitz grain bowl no wave ghosting. Kettlebell echo park authentic manifesting, new balance moon phase yuccie jonas mekas ceramics baffler ketamine therapy master cleanse blue bottle sound bath food truck. Bespoke breathwork 3 wolf moon neutra cupping ghosting. Candle making meggings normcore booktok cold-pressed semiotics orange wine roaster. Yuzu JOMO bushwick roaster baffler I think you should leave cupping tarot pull chemex new balance praxis helvetica xiao long bao. Sufjan grailed franzen banh mi waistcoat actually mate imposter syndrome vice meh grain bowl iPhone salvia. Omakase meh kogi intelligentsia mid-century bolaño lo-fi ugh.</p>
+        <!-- FAQ section -->
+        <section id="faq">
+            <article id="combo-title">
+                <h2 id="first-title">Frequently Asked</h2>
+                <h2 id="second-title">Questions</h2>
             </article>
-            <article id="nov-3">
-                <h3>Title: November 3, 2026</h3>
-                <p>Cardigan godard deep v, le corbusier mubi lion's mane roaster xiao long bao girl dinner af. Side hustle dream pop harissa situationship retro enneagram fam activated charcoal ascot orange wine. Duck fat four dollar toast tumeric oat milk. Dembow dog dad capitalist realism gochujang, shaman late capitalism swag wide-leg activated charcoal.</p>
-            </article>
-            <a href="blog.html">View All Blog Posts</a>
+            <p>Choosing a designer is a big deal! Let’s make sure we’re a good fit.</p>
+            <details open name="faq-group">
+                <summary>What kind of work do you do?</summary>
+                <p>I offer a range of design services including branding, web design, and video production. Let's discuss what your project needs and how I can help you achieve your dream product!</p>
+            </details>
+
+            <details name="faq-group">
+                <summary>What happens after I book?</summary>
+                <p>Once you book a consultation, I'll send you a confirmation email with all the details. Our first meeting will be an opportunity to discuss your project and determine how I can best assist you.</p>
+            </details>
+
+            <details name="faq-group">
+                <summary>How involved do I need to be?</summary>
+                <p>That depends on your project and your comfort level with the design process. I'll work with you to determine the best approach for your needs.</p>
+
+                <details>
+                <summary>What if I don't know what I want?</summary>
+                <p>Not a problem! Even if you only have a general idea, we can build from there to create something amazing. I will work with you to refine your vision and make a product that meets your needs.</p>
+                </details>
+            </details>
+
+            <details name="faq-group">
+                <summary>How long will it take?</summary>
+                <p>The timeline for your project will depend on its complexity and required assets. We can discuss this in detail during our consultation.Good design is a process, not a destination.</p>
+            </details>
+
+            <details name="faq-group">
+                <summary>How much will it cost?</summary>
+                <p>I understand that cost is a major consideration for many clients. During our consultation, we can discuss your project's scope and provide a detailed estimate by the end of our first meeting.</p>
+            </details>
+
+            <details name="faq-group">
+                <summary>What makes working with you different?</summary>
+                <p>I bring a unique perspective and approach to every project, focusing on creating solutions that are functional, accessible, and assist the end users, all while being pretty to look at. My goal is to understand your vision and translate it into a design that meets you and your users' needs.</p>
+            </details>
         </section>
 
         <!-- contact information -->
         <section id="contact">
-            <h2>Let's Connnect!</h2>
-            <form action="" method="post">
+            <article id="combo-title">
+                <h2 id="first-title">Ready to book?</h2>
+                <h2 id="second-title">Let's Connect!</h2>
+            </article>
+            <form action="submit-form.html" method="post">
                 <label for="name">Full Name</label>
                 <input type="text" id="name" name="name" required>
 
@@ -126,26 +202,7 @@
             <p>&copy; 2026 milliedesigns. All rights reserved.</p>
 
             <h2 id="contact-info">How to Connect</h2>
-            <table>
-            <caption>How To Connect</caption>
-            <thead>
-                <tr>
-                    <th scope="col"></th>
-                    <th scope="col">Email</th>
-                    <th scope="col">Phone</th>
-                    <th scope="col" colspan="2">Social Media</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <th scope="row">Details</th>
-                    <td><a href="mailto:milleedesigns@outlook.com">milleedesigns@outlook.com</a></td>
-                    <td>+1 (555) 555-5555</td>
-                    <td><a href="https://www.instagram.com/milleedesigns">@milleedesigns</a></td>
-                    <td><a href="https://www.twitch.tv/milleedesigns">twitch.tv/milleedesigns</a></td>
-                </tr>
-            </tbody>
-        </table>
+            
         </footer>
     </main>
 </body>
