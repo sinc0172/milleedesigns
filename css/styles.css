@@ -678,8 +678,9 @@ footer table td a:focus-visible {
   }
 }
 
+
 /* PREFERS DARK MODE */
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
     :root {
         --primary-color: #C24325;
         --secondary-color: #caf2e1;
@@ -719,4 +720,4 @@ footer table td a:focus-visible {
     #archives {
         color: var(--page-background);
     }
-}
+} */
