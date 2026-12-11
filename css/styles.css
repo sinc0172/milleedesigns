@@ -475,84 +475,47 @@ details {
 }
 
 /* HOMEPAGE: CONTACT FORM */
-#bottom-section {
+#contact {
     display: grid;
     grid-template-columns: 1fr 3fr;
     grid-template-areas:
-        "projects connect";
+        ". title"
+        ". connect";
+
+    padding: var(--section-padding);
 }
 
-#button-view-projects {
-    display: inline-block;
-    margin: 10px;
-    padding: var(--button);
-    background-color: var(--primary-color);
-    color: var(--page-background);
-    text-decoration: none;
-    border-radius: var(--border-radius);
+#contact h2 {
+    grid-area: title;
 }
 
-#button-view-projects:hover, #button-view-projects:focus {
-    background-color: var(--hover);
-    color: var(--text);
-    text-decoration: wavy underline;
-    text-decoration-color: var(--text);
-    border: 1px solid var(--text);
-}
-
-#contact {
+#contact form {
     grid-area: connect;
     padding: 0 0.5rem 4rem 1rem;
+    background-color: var(--surface);
+    padding: 20px;
+    border-radius: 10px;
 }
 
-#contact input[type=text], #contact input[type=email] {
-    width: 100%;
-    padding: var(--half-space);
-    margin: 10px 0;
-    box-sizing: border-box;
+input[type=text], input[type=email], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--primary);
+  border-radius: 10px;
+  box-sizing: border-box; 
+  margin-top: 6px; 
+  margin-bottom: 16px;
+  resize: vertical;
 }
 
-#contact select {
-    width: 100%;
-    padding: var(--half-space);
-    margin: 10px 0;
-    border: 1px solid #b4b2b1;
-    background-color: #fefefe;
+input[type=submit] {
+  background-color: var(--primary);
+  color: var(--neutral);
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
 }
-
-#contact textarea {
-    width: 100%;
-    padding: var(--half-space);
-}
-
-#contact button {
-    width: 100%;
-    border: none;
-    color: var(--page-background);
-    background-color: var(--primary-color);
-    text-decoration: none;
-    border-radius: var(--border-radius);
-    padding: var(--full-space);
-    font-weight: 500;
-}
-
-#contact button:hover, #contact button:focus {
-    width: 100%;
-    border: 1px solid var(--text);
-    color: var(--text);
-    background-color: var(--hover);
-    text-decoration: wavy underline;
-    text-decoration-color: var(--text);
-    font-weight: 500;
-    padding: var(--full-space);
-}
-
-#contact button:focus-visible {
-    outline: 0.2rem solid var(--primary-color);
-    outline-offset: 0.4rem;
-}
-
-
 
 /* STYLING THE ABOUT PAGE */
 #about-content {
