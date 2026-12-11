@@ -11,9 +11,6 @@
     --surface: #fff;
     --muted: #a8a8a8;
 
-    /* colour palette with oklch colour values */
-    --hover: oklch(0.65, 0.13, 34);
-
     /* page colour */
     background-color: var(--neutral);
 
@@ -36,7 +33,9 @@
     /* added spacing properties */
     --header: 0.5rem 4rem 0.5rem 2rem;
     --border-radius: 20px;
-    --section: 2rem 0 2rem 0;
+    --image-radius: 20px 20px 0 0;
+    --section-padding: 2rem 0.5rem 2rem 0.5rem;
+    --section-margin: 5rem 1rem 0 1rem;
 }
 
 /* image styling */
@@ -259,7 +258,7 @@ footer ul li a {
 }
 
 /* HOMEPAGE */
-/* skill list banner */
+/* HOMEPAGE: SKILLS*/
 
 #skills-list {
     display: flex;
@@ -278,7 +277,7 @@ footer ul li a {
     text-transform: uppercase;
 }
 
-/* about section */
+/* HOMEPAGE: ABOUT */
 #about {
     display: grid;
     grid-template-columns: 0.75fr 1fr;
@@ -291,7 +290,7 @@ footer ul li a {
     gap: 0px 50px;
 
     margin: 3rem 20rem 0 2rem;
-    padding: var(--section);
+    padding: var(--section-padding);
 }
 
 #about img {
@@ -321,10 +320,10 @@ footer ul li a {
     grid-area: image;
 }
 
-/* project card display */
+/* HOMEPAGE: PROJECTS */
 #projects {
-    margin: 5rem 1rem 0 1rem;
-    padding: var(--section);
+    margin: var(--section-margin);
+    padding: var(--section-padding);
 }
 
 #projects h2 {
@@ -355,7 +354,7 @@ footer ul li a {
 .card img {
     width: 100%;
     height: auto;
-    border-radius: 20px 20px 0 0;
+    border-radius: var(--image-radius);
 }
 
 .card h3 {
@@ -367,63 +366,90 @@ footer ul li a {
     text-align: center;
 }
 
-/* styling the ramblings section */
-#ramblings {
+/* HOMEPAGE: BLOG SECTION */
+#new-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 0.5fr 1fr 1fr;
     grid-template-areas:
-        "title link"
-        "first second";
-    gap: 40px;
+        "title description socials"
+        "post post post";
+    gap: 50px;
 
-    background-color: var(--text);
-    padding: 0.5rem 0.75rem 1rem 0.75rem;
+    margin: var(--section-margin);
+    padding: var(--section-padding);
 }
 
-#ramblings h2 {
+#new-content h2 {
     grid-area: title;
-    color: var(--secondary-color);
 }
 
-#ramblings a {
-    grid-area: link;
-    padding: 3rem 0 0 0;
-    color: var(--page-background);
-    text-decoration: none;
-    font-weight: 500;
+#new-content p {
+    grid-area: description;
+    margin: 3rem 7rem 0 0rem;
+    text-align: left;
 }
 
-#ramblings a:hover, #ramblings a:focus {
-    text-decoration: wavy underline;
-    color: var(--secondary-color);
-    font-weight: 500;
+#social-links {
+    grid-area: socials;
+    margin: 3rem 0 0 0;
 }
 
-#ramblings a:focus-visible {
-    outline: 0.2rem solid var(--primary-color);
-    outline-offset: 0.4rem;
+#recent-posts {
+    grid-area: post;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 0 5rem 0 5rem;
 }
 
-#ramblings article {
-    background-color: var(--page-background);
+.post {
+    flex: auto;
+}
+
+.post-link {
+    flex: content;
+    width: max-content;
+    height: max-content;
+    color: var(--dark);
+    background-color: var(--surface);
     border-radius: var(--border-radius);
-    padding: 1.5rem;
+
+    filter: drop-shadow(rgb(181, 181, 181) 1rem 1rem 10px);
 }
 
-#nov-5 {
-    grid-area: first;
-    --page-background: #caf2e1;
+.post-link h4 {
+    color: var(--dark);
+    text-align: center;
 }
 
-#nov-3 {
-    grid-area: second;
+.post-link img {
+    width: 100%;
+    border-radius: var(--image-radius);
 }
 
 /* HOMEPAGE: FAQ */
 #faq {
     background-color: var(--dark);
     color: var(--neutral);
+    padding: 4rem 1rem 2rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+        "title description"
+        "questions questions";
 }
+
+#faq h2 {
+    grid-area: title;
+}
+
+#faq p {
+    grid-area: description;
+    margin: 5rem 35rem 0 -10rem;
+}
+
+
+
 
 /* HOMEPAGE: CONTACT FORM */
 #bottom-section {
