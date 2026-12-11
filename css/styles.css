@@ -11,15 +11,18 @@
     --surface: #fff;
     --muted: #a8a8a8;
 
+    --page-background: #f5f2ef;
+    --text: #3e2b23;
+
     /* page colour */
-    background-color: var(--neutral);
+    background-color: var(--page-background);
 
     /* p typography properties */
     font-family: 'Lato', Helvetica, Arial, system-ui, sans-serif;
     font-size: 1rem;
     font-weight: 400;
     line-height: 1.2;
-    color: var(--dark);
+    color: var(--text);
 
     /* added sizing properities */
     --full: 1rem;
@@ -58,7 +61,7 @@
 h1 {
     font-family: 'Lato', Helvetica, Arial, system-ui, sans-serif;
     font-size: var(--half);
-    color: var(--neutral);
+    color: var(--page-background);
 }
 
 .first-title {
@@ -66,7 +69,7 @@ h1 {
     font-size: var(--double);
     font-weight: 900;
     line-height: 1.2;
-    color: var(--dark);
+    color: var(--text);
     text-decoration: none;
     text-transform: uppercase;
 }
@@ -276,7 +279,7 @@ footer li a {
     gap: 100px;
     list-style: none;
     height: 100px;
-    background-color: var(--dark);
+    background-color: #3E2B23;
     color: var(--neutral);
     margin: -0.5rem 0 0 0;
 }
@@ -441,7 +444,7 @@ footer li a {
 
 /* HOMEPAGE: FAQ */
 #faq {
-    background-color: var(--dark);
+    background-color: #3E2B23;
     color: var(--neutral);
     padding: 4rem 1rem 10rem 5rem;
 }
@@ -472,7 +475,7 @@ summary {
     font-weight: 650;
     transition: opacity .3s;
     background-color: var(--accent);
-    color: var(--dark);
+    color: #3E2B23;
     border-radius: var(--border-radius);
 }
 
@@ -559,7 +562,7 @@ input[type=submit] {
 }
 
 #about-content h3 {
-    color: var(--dark);
+    color: var(--text);
 }
 
 #about-content table {
@@ -760,48 +763,17 @@ input[type=submit] {
 
 
 /* PREFERS DARK MODE */
-/* @media (prefers-color-scheme: dark) {
-    --primary: #C24325;
-    --accent: #caf2e1;
-    --dark: #3E2B23;
-    --neutral: #f5f2ef;
-    --surface: #fff;
-    --muted: #a8a8a8;
-
-    --hover: oklch(0.65, 0.13, 34);
-    
-    background-color: var(--neutral);
-
-    #about-content h3 {
-        color: var(--button-color);
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-background: #121212;
+        --text: #f5f2ef;
     }
 
-    #about-content dt {
-        color: var(--button-color);
-    }
-
-    #ramblings {
-        background-color: var(--dark);
-    }
-
-    #ramblings a {
+    #recent-posts h3 {
         color: var(--text);
     }
 
-    h4 {
-        color: var(--primary-color);
+    .post-link {
+    filter: drop-shadow(rgb(51, 51, 51) 1rem 1rem 10px);
     }
-
-    #nov-5 {
-        --page-background: var(--text);
-        color: #000
-    }
-
-    #november h3 {
-        color: var(--button-color);
-    }
-
-    #archives {
-        color: var(--page-background);
-    }
-} */
+}

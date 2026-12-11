@@ -4,14 +4,16 @@ MTM1511 & MTM1544 Final Site
 
 ## CHANGES FROM SITE MAP/INITIAL WIREFRAMES:
 Only featuring 4 projects rather than 5. This is due to the limited available content (there isn't another project I am confident in showcasing yet). 
+
 The 'Ramblings' page has been changed to 'Blog'. This is a more recognizable navigation item and is a common word for what the page is meant to feature. 
 
 The layout now follows the PDF titled 'self-promo-site'. This mockup details my intentions with the site more accurately and is the groundwork for the entire final site. The content has been rearranged to follow this layout. The static image featuring the phone at the top is meant to be the demo reel that is added in the HTML.
 
-## Homepage:
-    SKILLS LIST:
-    Title element is hidden, only read by a screen reader.
+I chose a large hero video to demonstrate some of my work in a quick manner. I think this would likely be changed before a final working product, as it doesn't immediately showcase who I am. Changing this to a still image like the thumbnail might be more effective for the uzer experience. 
 
+The blog content sections are very minimal as of now, since I don't have the relevant content to share. I wanted to demonstrate how these sections would look once I do have that content. The video currently links out to my YouTube page, while in practice it would link to the relevant video. 
+
+## Homepage:
     H2 PAIRED HEADING:
     I think this is the proper way to set this up, as the entire thing is technically one h2 tag, but I need to seperate in order to properly style using CSS. 
 
