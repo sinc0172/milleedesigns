@@ -575,6 +575,18 @@ input[type=submit] {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 /* STYLING INDIVIDUAL PROJECT PAGES */
 #project-links {
     display: grid;
@@ -669,66 +681,66 @@ input[type=submit] {
 
 
 
-/* STYLING RAMBLINGS PAGE */
-#ramblings-main {
+/* STYLING BLOG PAGE */
+#main-blog {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
     grid-template-areas: 
-        "title title title ."
-        "archives content content content";
-    gap: 20px;
-    padding: 0 0 1rem 0;
+        "intro intro"
+        "archives blog";
+    grid-template-columns: 0.25fr 1fr;
+    padding: var(--section-padding);
+    margin: 0 3rem 0 3rem;
 }
 
-#ramblings-title {
-    grid-area: title;
-    margin: 0 0 0 40px;
-    border-bottom-style: solid;
-    border-color: var(--dark);
+#blog-intro {
+    grid-area: intro;
+    margin: 0 35rem 0 0;
 }
 
-#ramblings-title em {
-    color: var(--primary-color);
+#blog-intro h2 {
+    line-height: 0;
+}
+
+#blog-intro em {
     font-weight: 600;
 }
 
 #archives {
     grid-area: archives;
-    margin: 0 0 0 40px;
-    padding: var(--full-space);
-
-    background-color: var(--secondary-color);
-}
-
-#archives h3 {
-    margin: 0 0 0 10px;
-}
-
-#november {
-    grid-area: content;
-    display: grid;
-    gap: 10px;
-    padding: 0 0.5rem 0 0;
-    margin: 0 0 0 20px;
-}
-
-#november article {
-    padding: 1.5rem;
-    border-style: solid;
-    border-color: var(--dark);
+    background-color: var(--accent);
+    padding: 1rem;
     border-radius: var(--border-radius);
 }
 
-#november article em {
-    background-color: var(--primary-color);
-    border-radius: var(--border-radius);
-    padding: 0.75rem;
-    color: var(--page-background);
+#archives h3, a, li {
+    color: var(--dark);
+    list-style: none;
 }
 
+#first-post {
+    grid-area: blog;
 
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: var(--one-and-a-half);
+    width: fit-content;
+}
 
+#first-post h3 {
+    color: var(--dark);
+}
 
+.blog-post {
+    flex: 1;
+    flex-basis: 300px;
+    border: 2px solid var(--dark);
+    border-radius: var(--border-radius);
+    text-align: left;
+    background-color: var(--surface);
+    color: var(--dark);
+    padding: var(--one-and-a-half);
+}
 
 
 /* STYLING CONTACT PAGE */
