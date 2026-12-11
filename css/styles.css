@@ -84,7 +84,7 @@ h1 {
     color: var(--accent);
 }
 
-h3,{
+h3 {
     font-family: 'Lato', Helvetica, Arial, system-ui, sans-serif;
     font-size: var(--one-and-a-half);
     font-weight: 700;
