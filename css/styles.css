@@ -43,7 +43,7 @@
     height: auto;
 }
 
-*video {
+* video {
     max-width: 100%;
     height: auto;
 }
@@ -183,16 +183,48 @@ footer {
     display: grid;
     grid-template-columns: 1fr 2fr;
     grid-template-areas:
+        "logo title"
         "copyright socials";
-    gap: 40px;
+    gap: 10px;
 
     background-color: var(--primary);
-    color: #f5f2ef;
-    padding: var(--footer);
+    color: var(--neutral);
+    padding: 0.5rem 4rem 3rem 2rem;
+}
+
+footer img {
+    grid-area: logo;
+    margin: 0 0 0 -1rem;
 }
 
 footer p {
     grid-area: copyright;
+    margin: -1rem 0 0 0;
+}
+
+footer h2 {
+    grid-area: title;
+    font-family: 'Lato', Helvetica, Arial, system-ui, sans-serif;
+    font-size: var(--full);
+    font-weight: 700;
+    line-height: 1.2;
+    text-transform: uppercase;
+    color: var(--neutral);
+    margin: 3.5rem 0 0 2.5rem;
+}
+
+footer ul {
+    grid-area: socials;
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: -1rem 0 0 0;
+}
+
+footer ul li a {
+    color: var(--neutral);
+    text-decoration: underline;
+    text-transform: lowercase;
 }
 
 /* card display */
