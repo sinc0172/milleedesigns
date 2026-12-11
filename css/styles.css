@@ -517,6 +517,16 @@ input[type=submit] {
   border-radius: 4px;
 }
 
+
+
+
+
+
+
+
+
+
+
 /* STYLING THE ABOUT PAGE */
 #about-content {
     display: grid;
@@ -592,6 +602,13 @@ input[type=submit] {
     outline: 0.2rem solid var(--primary-color);
     outline-offset: 0.4rem;
 }
+
+
+
+
+
+
+
 
 /* STYLING INDIVIDUAL PROJECT PAGES */
 #project-links {
@@ -674,6 +691,19 @@ input[type=submit] {
     grid-template-columns: 1fr 1fr;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* STYLING RAMBLINGS PAGE */
 #ramblings-main {
     display: grid;
@@ -731,9 +761,26 @@ input[type=submit] {
     color: var(--page-background);
 }
 
+
+
+
+
+
 /* STYLING MAIN CONTACT PAGE */
 #main-contact {
-    background-color: var(--page-background);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "faq contact";
+}
+
+#main-contact #faq {
+    grid-area: faq;
+}
+
+#main-contact #contact {
+    grid-area: contact;
+    margin: 0 0 0 -10rem;
 }
 
 /* PREFERS REDUCED MOTION GUARD BLOCK */

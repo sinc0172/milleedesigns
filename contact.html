@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <a href="#main" class="skip-link">Skip to main content</a>
+    <a href="#main-contact" class="skip-link">Skip to main content</a>
 
     <header class="site-header" >
         <a href="index.html"><img src="images/logo/main.svg" alt="Logo for Millee Designs. Features a stylized lowercase 'm' with a subtitle stating 'Made by Millee'." width="200" height="250"></a>
@@ -26,7 +26,7 @@
         </nav>
     </header>
 
-    <main id="main">
+    <main id="main-contact">
         <!-- FAQ section -->
         <section id="faq">
             <h2 class="first-title">Frequently Asked</h2>
@@ -74,13 +74,12 @@
         <section id="contact">
             <h2 class="first-title">Ready to book?</h2>
             <h2 class="second-title">Let's Connect!</h2>
-            <p>Have a project in mind? Want to collaborate? Or just want to say hi? Fill out the form below and I'll get back to you as soon as possible!</p>
             <form action="submit-form.html" method="post">
                 <label for="name">Full Name</label>
-                <input type="text" id="name" name="name" required>
+                <input type="text" id="name" name="name" required placeholder="Your full name..">
 
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" required>
+                <input type="email" id="email" name="email" required placeholder="Full email address">
 
                 <label for="subject">Subject</label>
                 <select id="subject" name="subject" required>
@@ -91,9 +90,9 @@
                 </select>
 
                 <label for="message">Message</label>
-                <textarea id="message" rows="4" name="message" required></textarea>
+                <textarea id="message" rows="4" name="message" required placeholder="Write some details about your project here."></textarea>
 
-                <button type="submit">Send</button>
+                <button class="button" type="submit">Send Form</button>
             </form>
         </section>
     </main>
