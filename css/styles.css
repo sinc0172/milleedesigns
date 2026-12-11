@@ -44,6 +44,7 @@
 * img {
     max-width: 100%;
     height: auto;
+    border-radius: var(--border-radius)
 }
 
 * video {
@@ -52,7 +53,8 @@
     margin: -2rem 0 0 0;
 }
 
-/* heading styling */
+
+/* typography */
 h1 {
     font-family: 'Lato', Helvetica, Arial, system-ui, sans-serif;
     font-size: var(--half);
@@ -136,6 +138,7 @@ a {
     color: var(--neutral);
 }
 
+
 /* button styling */
 .button {
     display: inline-block;
@@ -161,6 +164,8 @@ a {
     outline-offset: 0.4rem;
     border-radius: 10px;
 }
+
+
 
 /* HEADER */
 .site-header {
@@ -250,9 +255,10 @@ footer ul {
     gap: 1rem;
     list-style: none;
     margin: -0.5rem 0 0 -2.5rem;
+    color: var(--neutral);
 }
 
-footer ul li a {
+footer li a {
     color: var(--neutral);
     text-decoration: underline;
     text-transform: lowercase;
@@ -300,7 +306,6 @@ footer ul li a {
     grid-area: image;
     width: 100%;
     height: auto;
-    border-radius: var(--border-radius);
 }
 
 #about h2 {
@@ -580,12 +585,6 @@ input[type=submit] {
 
 
 /* STYLING PROJECT PAGES */
-#main-projects {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: var(--full-space);
-    text-align: center;
-}
 
 #dirtypig, #mountadanac, #letstalk, #purefreshness {
     display: grid;
@@ -600,7 +599,8 @@ input[type=submit] {
 
 #dirtypig h2, #mountadanac h2, #letstalk h2, #purefreshness h2 {
     grid-area: title;
-    margin: 10px 0 0 40px;
+    margin: 10px 0 0 20px;
+    font-size: var(--triple);
 }
 
 .first {
@@ -618,7 +618,8 @@ input[type=submit] {
 
     list-style-type: none;
     list-style-position: outside;
-    font-weight: 500;
+    font-weight: 600;
+    text-transform: uppercase;
 }
 
 #dirtypig-images {
@@ -630,6 +631,7 @@ input[type=submit] {
 #mountadanac-images {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 10px;
 }
 
 #project-3 video {
@@ -639,13 +641,31 @@ input[type=submit] {
 #letstalk-images {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 10px;
 }
 
 #purefreshness-images {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 10px;
 }
- */
+
+#project-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 50px;
+    text-align: center;
+}
+
+#project-links a {
+    color: var(--primary);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+#project-links a:hover, #project-links a:focus {
+    text-decoration: underline;
+}
 
 
 /* STYLING BLOG PAGE */
@@ -679,13 +699,9 @@ input[type=submit] {
     border-radius: var(--border-radius);
 }
 
-#archives h3, li {
+#archives h3, #archives li, #archives a {
     color: var(--dark);
     list-style: none;
-}
-
-#archives a {
-    color: var(--dark);
 }
 
 #first-post {
