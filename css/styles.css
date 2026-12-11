@@ -634,10 +634,6 @@ input[type=submit] {
     gap: 10px;
 }
 
-#project-3 video {
-    width: 100%;
-}
-
 #letstalk-images {
     display: grid;
     grid-template-columns: 1fr 1fr;
