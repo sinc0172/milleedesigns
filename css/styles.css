@@ -336,6 +336,10 @@ footer ul li a {
     line-height: 0;
 }
 
+#projects p {
+    text-align: center;
+}
+
 #project-cards {
     display: flex;
     flex-wrap: wrap;
@@ -575,39 +579,12 @@ input[type=submit] {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-/* STYLING INDIVIDUAL PROJECT PAGES */
-#project-links {
+/* STYLING PROJECT PAGES */
+#main-projects {
     display: grid;
     grid-template-columns: 1fr 1fr;
     padding: var(--full-space);
     text-align: center;
-}
-
-#project-links a {
-    color: var(--primary-color);
-    font-weight: 500;
-    text-decoration: none;
-}
-
-#project-links a:hover, #project-links a:focus {
-    text-decoration: wavy underline;
-}
-
-#projects-links a:focus-visible {
-    outline: 0.2rem solid var(--primary-color);
-    outline-offset: 0.4rem;
 }
 
 #dirtypig, #mountadanac, #letstalk, #purefreshness {
@@ -617,7 +594,8 @@ input[type=submit] {
         "title first"
         "list second";
     gap: 5px;
-    padding: var(--full-space);
+    padding: var(--section-padding);
+    margin: var(--section-margin);
 }
 
 #dirtypig h2, #mountadanac h2, #letstalk h2, #purefreshness h2 {
@@ -667,18 +645,7 @@ input[type=submit] {
     display: grid;
     grid-template-columns: 1fr 1fr;
 }
-
-
-
-
-
-
-
-
-
-
-
-
+ */
 
 
 /* STYLING BLOG PAGE */
@@ -712,9 +679,13 @@ input[type=submit] {
     border-radius: var(--border-radius);
 }
 
-#archives h3, a, li {
+#archives h3, li {
     color: var(--dark);
     list-style: none;
+}
+
+#archives a {
+    color: var(--dark);
 }
 
 #first-post {
@@ -743,6 +714,7 @@ input[type=submit] {
 }
 
 
+
 /* STYLING CONTACT PAGE */
 #main-contact {
     display: grid;
@@ -759,6 +731,8 @@ input[type=submit] {
     grid-area: contact;
     margin: 0 0 0 -10rem;
 }
+
+
 
 /* PREFERS REDUCED MOTION GUARD BLOCK */
 @media (prefers-reduced-motion: reduce) {
