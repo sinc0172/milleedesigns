@@ -150,7 +150,6 @@ a {
     background-color: var(--neutral);
     color: var(--primary);
     text-decoration: underline;
-    text-decoration-style: double;
     text-decoration-color: var(--primary);
     border: 2px solid var(--primary);
 }
@@ -431,25 +430,49 @@ footer ul li a {
 #faq {
     background-color: var(--dark);
     color: var(--neutral);
-    padding: 4rem 1rem 2rem 5rem;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas: 
-        "title description"
-        "questions questions";
+    padding: 4rem 1rem 10rem 5rem;
 }
 
 #faq h2 {
-    grid-area: title;
+    line-height: 0;
 }
 
 #faq p {
-    grid-area: description;
-    margin: 5rem 35rem 0 -10rem;
+    padding: 0 0 2rem 0;
 }
 
+#questions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    align-items: start;
+}
 
+summary {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 44px;
+    padding: 16px 18px;
+    cursor: pointer;
+    font-size: 15.5px;
+    font-weight: 650;
+    transition: opacity .3s;
+    background-color: var(--accent);
+    color: var(--dark);
+    border-radius: var(--border-radius);
+}
 
+summary:hover, summary:focus {
+    border: solid 4px var(--neutral);
+}
+
+details {
+    padding: 0 18px 17px 47px;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 58ch;
+}
 
 /* HOMEPAGE: CONTACT FORM */
 #bottom-section {
