@@ -21,7 +21,7 @@
     font-family: 'Lato', Helvetica, Arial, system-ui, sans-serif;
     font-size: 1rem;
     font-weight: 400;
-    line-height: 1.5;
+    line-height: 1.2;
     color: var(--dark);
 
     /* added sizing properities */
@@ -35,6 +35,8 @@
 
     /* added spacing properties */
     --header: 0.5rem 4rem 0.5rem 2rem;
+    --border-radius: 20px;
+    --section: 2rem 0 2rem 0;
 }
 
 /* image styling */
@@ -133,6 +135,33 @@ a {
     color: var(--neutral);
 }
 
+/* button styling */
+.button {
+    display: inline-block;
+    margin: 10px;
+    padding: 1rem;
+    background-color: var(--primary);
+    color: var(--neutral);
+    text-decoration: none;
+    border-radius: 10px;
+    width: max-content;
+}
+
+.button:hover, .button:focus {
+    background-color: var(--neutral);
+    color: var(--primary);
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-decoration-color: var(--primary);
+    border: 2px solid var(--primary);
+}
+
+.button:focus-visible {
+    outline: 0.2rem solid var(--accent);
+    outline-offset: 0.4rem;
+    border-radius: 10px;
+}
+
 /* HEADER */
 .site-header {
     display: flex;
@@ -160,8 +189,9 @@ a {
 }
 
 .main-nav a:focus-visible {
-    outline: 0.2rem solid var(--surface);
+    outline: 0.2rem solid var(--accent);
     outline-offset: 1rem;
+    border-radius: 1px;
 }
 
 .skip-link {
@@ -251,52 +281,65 @@ footer ul li a {
 /* about section */
 #about {
     display: grid;
-    grid-template-columns: 500px 1fr;
+    grid-template-columns: 0.75fr 1fr;
     grid-template-areas: 
         "image title"
-        "image description"
+        "image line-1"
+        "image line-2"
         "image link"
         "image .";
-    gap: 20px;
+    gap: 0px 50px;
+
+    margin: 3rem 20rem 0 2rem;
+    padding: var(--section);
+}
+
+#about img {
+    grid-area: image;
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius);
 }
 
 #about h2 {
     grid-area: title;
 }
 
-#about p {
-    grid-area: description;
+#about-1 {
+    grid-area: line-1;
+}
+
+#about-2 {
+    grid-area: line-2;
 }
 
 #about a {
     grid-area: link;
-    text-decoration: none;
-    font-weight: 500;
-    color: var(--text);
-}
-
-#about a:hover, #about a:focus {
-    grid-area: link;
-    text-decoration: wavy underline;
-    color: var(--primary-color);
-}
-
-#about a:focus-visible {
-    outline: 0.2rem solid var(--primary-color);
-    outline-offset: 0.4rem;
 }
 
 #about img {
     grid-area: image;
 }
 
-/* card display */
-#projects-carousel {
+/* project card display */
+#projects {
+    margin: 5rem 1rem 0 1rem;
+    padding: var(--section);
+}
+
+#projects h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 0;
+}
+
+#project-cards {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
-    padding: var(--full-space);
+    padding: var(--one-and-a-half);
 }
 
 .card {
@@ -305,14 +348,14 @@ footer ul li a {
     border: 2px solid var(--dark);
     border-radius: var(--border-radius);
     text-align: center;
-    background-color: #f5f2ef;
-    color: #3e3b23;
+    background-color: var(--surface);
+    color: var(--dark);
 }
 
 .card img {
     width: 100%;
     height: auto;
-    border-radius: 10px 10px 0 0;
+    border-radius: 20px 20px 0 0;
 }
 
 .card h3 {
@@ -320,31 +363,8 @@ footer ul li a {
 }
 
 .card p {
-    margin: 10px;
-    text-align: justify;
-}
-
-.card a {
-    display: inline-block;
-    margin: 10px;
-    padding: var(--button);
-    background-color: var(--primary-color);
-    color: var(--page-background);
-    text-decoration: none;
-    border-radius: var(--border-radius);
-}
-
-.card a:hover, .card a:focus {
-    background-color: var(--hover);
-    color: var(--text);
-    text-decoration: wavy underline;
-    text-decoration-color: var(--text);
-    border: 1px solid var(--text);
-}
-
-.card a:focus-visible {
-    outline: 0.2rem solid var(--primary-color);
-    outline-offset: 0.4rem;
+    margin: 15px;
+    text-align: center;
 }
 
 /* styling the ramblings section */
