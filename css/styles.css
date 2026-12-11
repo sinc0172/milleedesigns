@@ -38,6 +38,8 @@
     --section-margin: 5rem 1rem 0 1rem;
 }
 
+
+
 /* image styling */
 * img {
     max-width: 100%;
@@ -256,6 +258,8 @@ footer ul li a {
     text-transform: lowercase;
 }
 
+
+
 /* HOMEPAGE */
 /* HOMEPAGE: SKILLS*/
 
@@ -272,7 +276,7 @@ footer ul li a {
 }
 
 #skills-list li {
-    font-weight: 700;
+    font-weight: 300;
     text-transform: uppercase;
 }
 
@@ -519,94 +523,55 @@ input[type=submit] {
 
 
 
-
-
-
-
-
-
-
-
-/* STYLING THE ABOUT PAGE */
-#about-content {
+/* STYLING ABOUT PAGE */
+#main-about section {
     display: grid;
-    grid-template-columns: 500px 2fr;
-    grid-template-areas: 
-        "image title"
-        "image intro"
-        "image outside"
-        "image p"
-        "image fav"
-        "image list"
-        "image link";
-    gap: 5px;
-    padding: 1rem 1rem 2rem 1rem;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "image about";
+    gap: 0;
+    
+    padding: var(--section-padding);
+    margin: 0 3rem 0 3rem;
 }
 
-#about-content img {
+#about-image {
     grid-area: image;
+    border-radius: var(--border-radius);
+}
+
+#about-content {
+    grid-area: about;
+    margin: 0 0 0 -4rem;
 }
 
 #about-content h2 {
-    grid-area: title;
-    margin: 20px;
+    line-height: 0;
 }
 
-#about-content #intro {
-    grid-area: intro;
-    margin: 20px;
-}
-
-#outside-design {
-    grid-area: outside;
-    margin: 20px;
-}
-
-#about-content p {
-    grid-area: p;
-    margin: 20px;
-}
-
-#about-fav {
-    grid-area: fav;
-    margin: 20px;
-} 
-
-#about-content dl {
-    grid-area: list;
-    margin: 20px;
-}
-
-#about-content dt {
-    font-weight: 500;
+#about-content h3 {
     color: var(--dark);
-    padding: 0 0.1rem 0 0;
 }
 
-#about-content #projects-link {
-    grid-area: link;
-    margin: 20px;
+#about-content table {
+    border-collapse: collapse;
 }
 
-#about-content a {
-    color: var(--primary-color);
-    font-weight: 500;
-    text-decoration: none;
+#about-content caption {
+    font-weight: 600;
+    text-align: left;
+    text-transform: uppercase;
+    padding: 0.5rem;
 }
 
-#about-content a:hover, #about-content a:focus {
-    text-decoration: wavy underline;
+#about-content thead {
+    color: var(--primary);
 }
 
-#about-content a:focus-visible {
-    outline: 0.2rem solid var(--primary-color);
-    outline-offset: 0.4rem;
+#about-content th, td {
+    text-align: left;
+    padding: 0.5rem 1rem 0.5rem 0.5rem;
 }
-
-
-
-
-
 
 
 
@@ -766,7 +731,7 @@ input[type=submit] {
 
 
 
-/* STYLING MAIN CONTACT PAGE */
+/* STYLING CONTACT PAGE */
 #main-contact {
     display: grid;
     grid-template-columns: 1fr 1fr;
